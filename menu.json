@@ -1,0 +1,34 @@
+{
+  "restaurantName": "Geographer's Private Kitchen",
+  "welcomeMessage": "为了准备最完美的熟成度，请提前挑选您的晚餐。",
+  "dishes": [
+    {
+      "category": "Main Course",
+      "name": "极佳级安格斯西冷 (Premium Angus Sirloin)",
+      "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092?w=800&q=80",
+      "desc": "经典的肉食者选择，肉质扎实，肉味浓郁。",
+      "options": ["3分熟 (Medium Rare)", "5分熟 (Medium)"]
+    },
+    {
+      "category": "Main Course",
+      "name": "M5+ 澳洲肉眼 (M5+ Ribeye)",
+      "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=800&q=80",
+      "desc": "极其丰富的油花，加热后散发诱人的奶香味，入口即化。",
+      "options": ["5分熟 (Medium)", "7分熟 (Medium Well)"]
+    },
+    {
+      "category": "Staple",
+      "name": "黑松露野生菌炒饭",
+      "image": "https://images.unsplash.com/photo-1600490033565-05f68c24b0fb?w=800&q=80",
+      "desc": "搭配现刨黑松露碎片，香气扑鼻的保底神器。",
+      "options": ["标准分量", "小份尝鲜"]
+    },
+    {
+      "category": "Appetizer",
+      "name": "番茄奶酪沙拉 (Caprese Salad)",
+      "image": "https://images.unsplash.com/photo-1592417817098-8fd3d9eb14a5?w=800&q=80",
+      "desc": "清爽解腻，平衡牛排的油脂感。",
+      "options": ["标准"]
+    }
+  ]
+}
